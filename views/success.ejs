@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Successful</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .success-message {
+            background-color: #dff0d8;
+            border: 1px solid #d6e9c6;
+            color: #3c763d;
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+        .vendor-details {
+            background-color: #f5f5f5;
+            padding: 20px;
+            border-radius: 4px;
+        }
+        .nav-links {
+            margin-bottom: 20px;
+        }
+        .nav-links a {
+            margin-right: 15px;
+            color: #0066cc;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-links">
+        <a href="/">Register New Vendor</a>
+        <a href="/vendors">View All Vendors</a>
+    </div>
+    <div class="success-message">
+        <h2>Registration Successful!</h2>
+        <p>The vendor has been successfully registered in the system.</p>
+    </div>
+    
+    <div class="vendor-details">
+        <h3>Vendor Details:</h3>
+        <p><strong>Company Name:</strong> <%= vendor.name %></p>
+        <p><strong>Email:</strong> <%= vendor.email %></p>
+        <p><strong>Phone:</strong> <%= vendor.phone %></p>
+        <p><strong>Address:</strong> <%= vendor.address %></p>
+        <p><strong>Business Type:</strong> <%= vendor.businessType %></p>
+        <p><strong>Registration Date:</strong> <%= new Date(vendor.registrationDate).toLocaleDateString() %></p>
+    </div>
+</body>
+</html>
